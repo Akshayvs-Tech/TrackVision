@@ -1,0 +1,21 @@
+# tracker_type: botsort
+tracker_type: botsort
+
+# Detection thresholds
+track_high_thresh: 0.5
+track_low_thresh: 0.1
+new_track_thresh: 0.6
+
+# How many frames to keep a lost track alive
+# Default is 30 (~1 sec).  We set 900 (~30 sec at 30fps)
+# so BoT-SORT itself tries to re-associate tracks for longer.
+track_buffer: 900
+
+match_thresh: 0.8
+fuse_score: true
+
+# BoT-SORT specific
+gmc_method: sparseOptFlow
+proximity_thresh: 0.5
+appearance_thresh: 0.25
+with_reid: false
